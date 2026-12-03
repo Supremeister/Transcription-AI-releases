@@ -12,7 +12,7 @@
 
 ## ТЕСТЕР СИСТЕМЫ
 
-[![Download Tester](https://img.shields.io/badge/Download_Tester-%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D0%BE-8A6D3B?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Supremeister/Transcription-AI-releases/releases/latest/download/Transcriptor-Tester.exe)
+[![Download Tester](https://img.shields.io/badge/Download_Tester-8A6D3B?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Supremeister/Transcription-AI-releases/releases/latest/download/Transcriptor-Tester.exe)
 
 Для тех, кто не знает, есть ли у него видеокарта: запустите тестер — он проверит систему и подскажет, какой вариант выбрать, GPU или CPU.
 
